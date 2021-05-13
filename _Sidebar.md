@@ -1,18 +1,18 @@
-* ContextMenu
-  * Overview
-  * Scripts created with the ContextMenu
-  * Performance
-* MenuPool
-* Menus
-  * Default Menu
-  * Scrollable Menu
-* Items
-  * Item
-  * TextItem
-  * CheckboxItem
-  * SubmenuItem
-* Other classes
-  * Color
-  * Rect
-  * Sprite
-  * Text
+* **ContextMenu**
+  * [Overview](https://github.com/Kiminaze/ContextMenu/wiki)
+  * [Scripts created with the ContextMenu](https://github.com/Kiminaze/ContextMenu/wiki/Scripts-created-with-the-ContextMenu)
+  * [Performance](https://github.com/Kiminaze/ContextMenu/wiki/Performance)
+* **MenuPool**
+* **Menus**
+  * [Default Menu](https://github.com/Kiminaze/ContextMenu/wiki/Default-Menu)
+  * [Scrollable Menu](https://github.com/Kiminaze/ContextMenu/wiki/Scrollable-Menu)
+* **Items**
+  * [Item](https://github.com/Kiminaze/ContextMenu/wiki/Item)
+  * [TextItem](https://github.com/Kiminaze/ContextMenu/wiki/TextItem)
+  * [CheckboxItem](https://github.com/Kiminaze/ContextMenu/wiki/CheckboxItem)
+  * [SubmenuItem](https://github.com/Kiminaze/ContextMenu/wiki/SubmenuItem)
+* **Other classes**
+  * [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)
+  * [Rect](https://github.com/Kiminaze/ContextMenu/wiki/Rect)
+  * [Sprite](https://github.com/Kiminaze/ContextMenu/wiki/Sprite)
+  * [Text](https://github.com/Kiminaze/ContextMenu/wiki/Text)
