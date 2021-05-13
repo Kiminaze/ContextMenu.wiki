@@ -62,3 +62,4 @@ local red   = Colors.Red
 local green = Colors.Green
 local blue  = Colors.Blue
 ```
+Calling a non-existant color will result in "MISSING_COLOR", which is Magenta.
