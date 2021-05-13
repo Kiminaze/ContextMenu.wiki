@@ -2,8 +2,8 @@
   * [Overview](https://github.com/Kiminaze/ContextMenu/wiki)
   * [Scripts created with the ContextMenu](https://github.com/Kiminaze/ContextMenu/wiki/Scripts-created-with-the-ContextMenu)
   * [Performance](https://github.com/Kiminaze/ContextMenu/wiki/Performance)
-* **MenuPool**
 * **Menus**
+  * [MenuPool](https://github.com/Kiminaze/ContextMenu/wiki/MenuPool)
   * [Default Menu](https://github.com/Kiminaze/ContextMenu/wiki/Default-Menu)
   * [Scrollable Menu](https://github.com/Kiminaze/ContextMenu/wiki/Scrollable-Menu)
 * **Items**
