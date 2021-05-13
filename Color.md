@@ -1,4 +1,5 @@
 ## Working with colors in the ContextMenu
+A lot of components in the ContextMenu use colors to display their elements (text, background, border, etc.).
 Working with colors is made really easy in the ContextMenu. Colors are created using RGBA values ranging from 0-255.
 <br><br>
 
