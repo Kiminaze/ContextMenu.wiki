@@ -58,7 +58,7 @@ local seethroughRed = red:Opacity(150)
 ### Using existing colors
 There is a list of predefined colors included in the Color.lua. You can access those by simply calling Colors.COLOR_NAME:
 ```lua
-local red = Colors.Red
+local red   = Colors.Red
 local green = Colors.Green
-local blue = Colors.Blue
+local blue  = Colors.Blue
 ```
