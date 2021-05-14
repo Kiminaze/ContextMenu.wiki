@@ -50,3 +50,13 @@ Citizen.CreateThread(function()
     end
 end)
 ```
+<br>
+
+### Getting the width of a TextElement
+
+You can retrieve the current width of a TextElement using the GetWidth() function of the TextElement.
+```lua
+local myText = TextElement("Hello world!")
+
+local textWidth = myText:GetWidth()
+```
