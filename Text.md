@@ -1,4 +1,5 @@
 ## Working with TextElement in the ContextMenu
+
 All items in the ContextMenu use this TextElement to display their text.
 For the menu itself you normally never need to create this manually (unlike e.g. a new [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)).
 You can however use this class to draw additional text on the screen (e.g. for custom HUD elements).
