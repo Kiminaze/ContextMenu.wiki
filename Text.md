@@ -1,26 +1,29 @@
-## Working with TextElement in the ContextMenu
+## Working with Text in the ContextMenu
 
-All items in the ContextMenu use this TextElement to display their text.
+All items in the ContextMenu use this Text to display their title.
 For the menu itself you normally never need to create this manually (unlike e.g. a new [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)).
 You can however use this class to draw additional text on the screen (e.g. for custom HUD elements).
 <br><br>
 
 ### Creating a new text
 
-To create a new text you can use the `TextElement(text)` function. This will result in a new TextElement being created.
+To create a new text you can use the `Text(text, color)` function. This will result in a new Text being created.
 ```lua
-local myText = TextElement("Hello world!", Colors.White)
+local myText1 = Text("Hello world!", Colors.Red)
+
+-- results in white text color
+local myText2 = Text("Goodbye!")
 ```
 <br>
 
-### TextElement variables
+### Text variables
 
-TextElement provides 4 distinct variables. These are also the only things you would ever want to change.
+Text provides 4 distinct variables. These are also the only things you would ever want to change.
 ```lua
-local myText = TextElement("Hello world!")
+local myText = Text("Hello world!")
 
 -- prints the actual text
-print(myText.text)
+print(myText.title)
 
 -- change the position on the screen
 -- vector2(0.0, 0.0) is left top corner of the safezone
@@ -35,13 +38,13 @@ myText.color = Colors.Green
 ```
 <br>
 
-### Drawing the TextElement on the screen
+### Drawing the Text on the screen
 
-Drawing text must be done every frame and can be achieved using the Draw() function of the TextElement.
+Drawing text must be done every frame and can be achieved using the Draw() function of the Text.
 Example:
 ```lua
 Citizen.CreateThread(function()
-    local myText = TextElement("Hello world!")
+    local myText = Text("Hello world!")
     
     while (true) do
         Citizen.Wait(0)
@@ -52,11 +55,11 @@ end)
 ```
 <br>
 
-### Getting the width of a TextElement
+### Getting the width of a Text
 
-You can retrieve the current width of a TextElement using the GetWidth() function of the TextElement.
+You can retrieve the current width of a Text using the GetWidth() function of the Text.
 ```lua
-local myText = TextElement("Hello world!")
+local myText = Text("Hello world!")
 
 local textWidth = myText:GetWidth()
 ```
