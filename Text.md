@@ -7,7 +7,7 @@ You can however use this class to draw additional text on the screen (e.g. for c
 
 ### Creating a new text
 
-To create a new text you can use the `Text(text, color)` function. This will result in a new Text being created.
+To create a new text you can use the `Text(title, color)` function. This will result in a new Text being created.
 ```lua
 local myText1 = Text("Hello world!", Colors.Red)
 
