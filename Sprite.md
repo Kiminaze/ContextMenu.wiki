@@ -80,4 +80,7 @@ You can simply create a new texture dictionary by using the program OpenIV.
 12. Put the newly created texture dictionary in the "stream" folder.
 ![](https://user-images.githubusercontent.com/23198712/121275225-7a8ee200-c8cc-11eb-845e-5b3f5b986ee3.png)
 
-13. To use them ingame, just follow
+13. To use them ingame, just follow the instructions in [Drawing the Sprite on the screen](https://github.com/Kiminaze/ContextMenu/wiki/Sprite#drawing-the-sprite-on-the-screen) and use the filename of the dictionary as "dict" and the name of the added images as "name".
+```lua
+local customSprite = Sprite("newTextDict", "LogoTebex")
+```
