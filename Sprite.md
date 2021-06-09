@@ -61,3 +61,23 @@ end)
 
 ### Displaying custom sprites / images / textures using a TextureDictionary
 
+You can simply create a new texture dictionary by using the program OpenIV.
+1. Open OpenIV.
+2. Switch to "Edit Mode" top right corner.
+3. Click "New"
+4. (optional) Create a new folder.
+5. Create a Texture Dictionary (.ytd).
+![](https://user-images.githubusercontent.com/23198712/121274144-284cc180-c8ca-11eb-800f-3fc29ec00b00.png)
+
+6. Open the newly created Texture Dictionary.
+7. Click "Import" in the top left corner.
+8. You can now select most image formats (like png, jpg, etc) to import.
+9. (optional) Import more images.
+10. Press "Save" in the bottom right.
+![](https://user-images.githubusercontent.com/23198712/121274332-94c7c080-c8ca-11eb-9318-295a797f6557.png)
+
+11. Create a "stream" folder in your resource.
+12. Put the newly created texture dictionary in the "stream" folder.
+![](https://user-images.githubusercontent.com/23198712/121275225-7a8ee200-c8cc-11eb-845e-5b3f5b986ee3.png)
+
+13. To use them ingame, just follow
