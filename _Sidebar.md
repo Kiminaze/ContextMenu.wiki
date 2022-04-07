@@ -1,6 +1,6 @@
 * **ContextMenu**
   * [Overview](https://github.com/Kiminaze/ContextMenu/wiki)
-  * [What to do when creating your own menu](https://github.com/Kiminaze/ContextMenu/wiki/What-to-do-when-creating-your-own-menu)
+  * [How to add your own options to the menu](https://github.com/Kiminaze/ContextMenu/wiki/What-to-do-when-creating-your-own-menu)
   * [Scripts created with the ContextMenu](https://github.com/Kiminaze/ContextMenu/wiki/Scripts-created-with-the-ContextMenu)
   * [Performance](https://github.com/Kiminaze/ContextMenu/wiki/Performance)
 * **Menus**
