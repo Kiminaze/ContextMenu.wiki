@@ -1,4 +1,3 @@
-# How to add your own options to the menu
 Adding your own options is quite easy once you get the gist of it.
 
 ## Register a function to the menu
