@@ -1,5 +1,5 @@
 # [Overview](https://github.com/Kiminaze/ContextMenu/wiki)
-  * [How to add your own options to the menu](https://github.com/Kiminaze/ContextMenu/wiki/How-to-add-your-own-options-to-the-menu)
+  * [Quick start](https://github.com/Kiminaze/ContextMenu/wiki/Quick-start)
   * [Performance](https://github.com/Kiminaze/ContextMenu/wiki/Performance)
   * [Scripts created with the ContextMenu](https://github.com/Kiminaze/ContextMenu/wiki/Scripts-created-with-the-ContextMenu)
 
