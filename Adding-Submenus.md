@@ -1,4 +1,4 @@
-### AddSubmenu(parentMenuId, title)
+## AddSubmenu(parentMenuId, title)
 Adds a new submenu to the specified parent menu.
 
 ```lua
@@ -23,7 +23,7 @@ local playerMenu, playerMenuItem = ECM:AddSubmenu(0, "Player")
 local animMenu, animMenuItem = ECM:AddSubmenu(playerMenu, "Animations")
 ```
 
-### AddScrollSubmenu(parentMenuId, title, maxItems)
+## AddScrollSubmenu(parentMenuId, title, maxItems)
 Adds a new scroll submenu to the specified parent menu. This type of menu allows scrolling through the options.
 
 ```lua
@@ -41,7 +41,7 @@ local menuId, itemId = ECM:AddScrollSubmenu(parentMenuId, title, maxItems)
 | **menuId** | integer | 1 and above | The menu id of the submenu. |
 | **itemId** | integer | 1 and above | The item id of the submenus item. |
 
-### AddPageSubmenu(parentMenuId, title, maxItems)
+## AddPageSubmenu(parentMenuId, title, maxItems)
 Adds a new page submenu to the specified parent menu. This type of menu allows flipping through the options.
 
 ```lua
