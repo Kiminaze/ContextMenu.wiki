@@ -6,6 +6,7 @@ local ECM = exports["ContextMenu"]
 It shortens code writing by a lot and makes it more readable.
 
 ### Read further:
+  * [Quick start](https://github.com/Kiminaze/ContextMenu/wiki/Quick-start)
   * [Creating the menu](https://github.com/Kiminaze/ContextMenu/wiki/Creating-the-menu)
   * [Adding submenus](https://github.com/Kiminaze/ContextMenu/wiki/Adding-Submenus)
   * [Adding items](https://github.com/Kiminaze/ContextMenu/wiki/Adding-Items)
