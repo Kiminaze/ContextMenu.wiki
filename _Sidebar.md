@@ -12,6 +12,6 @@
 # Object2D classes
   * [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)
   * [Rect](https://github.com/Kiminaze/ContextMenu/wiki/Rect)
-  * [Border](https://github.com/Kiminaze/ContextMenu/wiki/Border)
   * [Sprite](https://github.com/Kiminaze/ContextMenu/wiki/Sprite)
+  * [SpriteUV](https://github.com/Kiminaze/ContextMenu/wiki/SpriteUV)
   * [Text](https://github.com/Kiminaze/ContextMenu/wiki/Text)
