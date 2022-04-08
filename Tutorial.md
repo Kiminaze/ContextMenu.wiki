@@ -3,6 +3,7 @@ All functions assume that you already set up the following in the script you are
 ```lua
 local ECM = exports["ContextMenu"]
 ```
+It shortens code writing by a lot and makes it more readable.
 
 ## Creating the menu
 
