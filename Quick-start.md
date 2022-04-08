@@ -52,8 +52,7 @@ ECM:Register(function(screenPosition, hitSomething, worldPosition, hitEntity, no
 end)
 ```
 
-# For more information, check the tutorial!
-# [Tutorial](https://github.com/Kiminaze/ContextMenu/wiki/Tutorial)
+# For more information, check the öother tutorial sections!
   * [Creating the menu](https://github.com/Kiminaze/ContextMenu/wiki/Creating-the-menu)
   * [Adding submenus](https://github.com/Kiminaze/ContextMenu/wiki/Adding-Submenus)
   * [Adding items](https://github.com/Kiminaze/ContextMenu/wiki/Adding-Items)
