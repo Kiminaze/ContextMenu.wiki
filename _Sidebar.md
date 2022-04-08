@@ -1,6 +1,8 @@
 * **[Overview](https://github.com/Kiminaze/ContextMenu/wiki)**
   * [How to add your own options to the menu](https://github.com/Kiminaze/ContextMenu/wiki/How-to-add-your-own-options-to-the-menu)
   * [Performance](https://github.com/Kiminaze/ContextMenu/wiki/Performance)
+* **[Tutorial](https://github.com/Kiminaze/ContextMenu/wiki/Tutorial)**
+
 * **[Scripts created with the ContextMenu](https://github.com/Kiminaze/ContextMenu/wiki/Scripts-created-with-the-ContextMenu)**
 * **Object2D classes**
   * [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)
@@ -8,3 +10,4 @@
   * [Border](https://github.com/Kiminaze/ContextMenu/wiki/Border)
   * [Sprite](https://github.com/Kiminaze/ContextMenu/wiki/Sprite)
   * [Text](https://github.com/Kiminaze/ContextMenu/wiki/Text)
+
