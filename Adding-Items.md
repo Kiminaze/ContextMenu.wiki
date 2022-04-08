@@ -1,8 +1,10 @@
-## AddItem
+## AddItem(menuId, title, func)
 Adds a new default item to the specified menu.
 
 ```lua
-local itemId = ECM:AddItem(menuId, title, func)
+local itemId = ECM:AddItem(menuId, title, function()
+
+end)
 ```
 
 | Parameter | Type | Range | Description |
@@ -15,7 +17,7 @@ local itemId = ECM:AddItem(menuId, title, func)
 | --- | --- | --- | --- |
 | **itemId** | integer | 1 and above | The item id of the item for referencing. |
 
-### AddItems
+### AddItems(itemList)
 Adds a list of default items to the specified menu. Really useful and less resource intensive if adding a lot of similar items at once.
 E.g. listing many animations in a menu.
 
@@ -38,7 +40,7 @@ local itemIds = ECM:AddItems(itemList)
 | --- | --- | --- | --- |
 | **itemIds** | list of integers | - | The item ids of the items for referencing. |
 
-## AddTextItem
+## AddTextItem(menuId, title)
 Adds a new item to the specified menu that has no interaction.
 
 ```lua
@@ -54,7 +56,7 @@ local itemId = ECM:AddTextItem(menuId, title)
 | --- | --- | --- | --- |
 | **itemId** | integer | 1 and above | The item id of the item for referencing. |
 
-## AddCheckboxItem
+## AddCheckboxItem(menuId, title, checked)
 Adds an item with a checkbox to the specified menu.
 
 ```lua
@@ -71,7 +73,7 @@ local itemId = ECM:AddCheckboxItem(menuId, title, checked)
 | --- | --- | --- | --- |
 | **itemId** | integer | 1 and above | The item id of the item for referencing. |
 
-## AddSpriteItem
+## AddSpriteItem(menuId, textureDict, textureName)
 Adds an item without text and just an image to the specified menu. Images must be supplied via a texture dictionary.
 
 ```lua
