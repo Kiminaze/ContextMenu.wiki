@@ -13,7 +13,8 @@ ECM:Register(function(screenPosition, hitSomething, worldPosition, hitEntity, no
 
 end)
 ```
-| Variable | Type | Range | Description |
+
+| Parameter | Type | Range | Description |
 | --- | --- | --- | --- |
 | **screenPosition** | vector2 | (0, 0) to (1, 1) | The position of the cursor on the screen. |
 | **hitSomething** | bool | true or false | If anything was clicked at all. |
