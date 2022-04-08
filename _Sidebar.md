@@ -9,7 +9,7 @@
   * [Adding items](https://github.com/Kiminaze/ContextMenu/wiki/Adding-Items)
   * [Item functions](https://github.com/Kiminaze/ContextMenu/wiki/Item-functions)
 
-# Object2D classes
+# [Object2D classes](https://github.com/Kiminaze/ContextMenu/wiki/Object2D-classes)
   * [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)
   * [Rect](https://github.com/Kiminaze/ContextMenu/wiki/Rect)
   * [Sprite](https://github.com/Kiminaze/ContextMenu/wiki/Sprite)
