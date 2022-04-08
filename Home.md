@@ -11,23 +11,20 @@ ContextMenu is a script that allows you to create your own menus for any kind of
 
 ***
 
-* **ContextMenu**
-  * [Overview](https://github.com/Kiminaze/ContextMenu/wiki)
-  * [What to do when creating your own menu](https://github.com/Kiminaze/ContextMenu/wiki/What-to-do-when-creating-your-own-menu)
-  * [Scripts created with the ContextMenu](https://github.com/Kiminaze/ContextMenu/wiki/Scripts-created-with-the-ContextMenu)
+# [Overview](https://github.com/Kiminaze/ContextMenu/wiki)
   * [Performance](https://github.com/Kiminaze/ContextMenu/wiki/Performance)
-* **Menus**
-  * [MenuPool](https://github.com/Kiminaze/ContextMenu/wiki/MenuPool)
-  * [Default Menu](https://github.com/Kiminaze/ContextMenu/wiki/Default-Menu)
-  * [Scrollable Menu](https://github.com/Kiminaze/ContextMenu/wiki/Scrollable-Menu)
-* **Items**
-  * [Item](https://github.com/Kiminaze/ContextMenu/wiki/Item)
-  * [TextItem](https://github.com/Kiminaze/ContextMenu/wiki/TextItem)
-  * [CheckboxItem](https://github.com/Kiminaze/ContextMenu/wiki/CheckboxItem)
-  * [SubmenuItem](https://github.com/Kiminaze/ContextMenu/wiki/SubmenuItem)
-* **Other classes**
+  * [Scripts created with the ContextMenu](https://github.com/Kiminaze/ContextMenu/wiki/Scripts-created-with-the-ContextMenu)
+
+# [Tutorial](https://github.com/Kiminaze/ContextMenu/wiki/Tutorial)
+  * [Quick start](https://github.com/Kiminaze/ContextMenu/wiki/Quick-start)
+  * [Creating the menu](https://github.com/Kiminaze/ContextMenu/wiki/Creating-the-menu)
+  * [Adding submenus](https://github.com/Kiminaze/ContextMenu/wiki/Adding-Submenus)
+  * [Adding items](https://github.com/Kiminaze/ContextMenu/wiki/Adding-Items)
+  * [Item functions](https://github.com/Kiminaze/ContextMenu/wiki/Item-functions)
+
+# [Object2D classes](https://github.com/Kiminaze/ContextMenu/wiki/Object2D-classes)
   * [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)
   * [Rect](https://github.com/Kiminaze/ContextMenu/wiki/Rect)
-  * [Border](https://github.com/Kiminaze/ContextMenu/wiki/Border)
   * [Sprite](https://github.com/Kiminaze/ContextMenu/wiki/Sprite)
+  * [SpriteUV](https://github.com/Kiminaze/ContextMenu/wiki/SpriteUV)
   * [Text](https://github.com/Kiminaze/ContextMenu/wiki/Text)
