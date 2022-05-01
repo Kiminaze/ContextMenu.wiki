@@ -11,6 +11,8 @@
 
 # [Object2D classes](https://github.com/Kiminaze/ContextMenu/wiki/Object2D-classes)
   * [Color](https://github.com/Kiminaze/ContextMenu/wiki/Color)
+  * [Object2D](https://github.com/Kiminaze/ContextMenu/wiki/Object2D)
+  * [Container](https://github.com/Kiminaze/ContextMenu/wiki/Container)
   * [Rect](https://github.com/Kiminaze/ContextMenu/wiki/Rect)
   * [Sprite](https://github.com/Kiminaze/ContextMenu/wiki/Sprite)
   * [SpriteUV](https://github.com/Kiminaze/ContextMenu/wiki/SpriteUV)
