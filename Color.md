@@ -23,26 +23,16 @@ Should you not pass parameters to the function, it'll simply return a black colo
 | **a** | integer | 0-255 | 255 | The alpha channel of the color. |
 
 ```lua
-local red   = Color(255, 0, 0)
-local green = Color(0, 255, 0)
-local blue  = Color(0, 0, 255)
-```
-
-You can also work with the opacity / alpha value of a color:
-```lua
-local seethroughRed = Color(255, 0, 0, 150)
+local red   = Color(255, 0, 0, 255)
+local green = Color(0, 255, 0, 255)
+local blue  = Color(0, 0, 255, 255)
 ```
 
 Other possible combinations:
 ```lua
--- same as Color(0, 0, 0, 255)
-local black = Color()
-
--- same as Color(255, 0, 0, 255)
-local red   = Color(255)
-
--- same as Color(0, 255, 0, 255)
-local green = Color(0, 255)
+local black = Color()           -- same as Color(0, 0, 0, 255)
+local red   = Color(255)        -- same as Color(255, 0, 0, 255)
+local green = Color(0, 255)     -- same as Color(0, 255, 0, 255)
 ```
 
 ## Parameters
