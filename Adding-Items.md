@@ -17,7 +17,7 @@ end)
 | --- | --- | --- | --- |
 | **itemId** | integer | 1 and above | The item id of the item for referencing. |
 
-### AddItems(itemList)
+## AddItems(itemList)
 Adds a list of default items to the specified menu. Really useful and less resource intensive if adding a lot of similar items at once.
 E.g. listing many animations in a menu.
 
